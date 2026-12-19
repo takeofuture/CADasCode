@@ -252,3 +252,20 @@ engineering applications.
 
 **From engineering drawings to physical parts — AI-assisted,
 reproducible, and human-verified.**
+
+## 📄 License
+
+The original source code and Jupyter notebooks in this repository
+are released under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Takeo Shibata
+
+You are welcome to use, modify, and redistribute the code for
+educational, research, personal, and commercial purposes,
+subject to the terms of the MIT License.
+
+Third-party libraries, datasets, pretrained models, research papers,
+and external resources remain subject to their respective licenses.
+
+Presentation slides, videos, and other media are excluded from
+the MIT License unless otherwise explicitly stated.
