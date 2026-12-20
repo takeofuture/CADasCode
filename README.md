@@ -15,7 +15,7 @@ validation, numerical simulation, and AI-assisted engineering workflows.
 
 **CAD as Code: Reproducible Parametric 3D Design with Python**
 
-- [Official Presentation Page](https://pretalx.com/pydata-global-2026/talk/EMVWCF/)
+- [SpeakerDeck] (https://speakerdeck.com/takeofuture/cadascode)
 - [YouTube Recording](https://www.youtube.com/watch?v=aytH6uxYiG0&list=PLJheqEThiVU4&index=19&t=2s)
 
 ### DLHACK
